@@ -46,4 +46,4 @@ A public DNA sequence dataset will be used for testing.
 
 Author
 
-UpStartInterns Task 01 – Sequence Handling
+UpStartInterns Task 01 – Sequence Handling 
